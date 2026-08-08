@@ -1,0 +1,5 @@
+prog
+*.o
+*.out
+lighten.ppm
+darken.ppm

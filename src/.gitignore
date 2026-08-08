@@ -1,0 +1,6 @@
+prog
+*.o
+*.out
+*.exe
+lighten.ppm
+darken.ppm
