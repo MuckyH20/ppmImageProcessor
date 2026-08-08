@@ -1,6 +1,6 @@
 
 ````markdown
-# PPM Image Manipulator
+# PPM Image Processor
 
 Loads a P3 (plain text) PPM image, lightens or darkens it, and writes the result
 back out.
